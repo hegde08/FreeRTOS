@@ -1,0 +1,10 @@
+16:16:42 **** Incremental Build of configuration Debug for project Prirority_Project ****
+make -j16 all 
+arm-none-eabi-size  Prirority_Project.elf 
+   text	   data	    bss	    dec	    hex	filename
+  26356	    108	   6140	  32604	   7f5c	Prirority_Project.elf
+Finished building: default.size.stdout
+ 
+
+16:16:42 Build Finished. 0 errors, 0 warnings. (took 342ms)
+
